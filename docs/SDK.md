@@ -25,6 +25,8 @@
 
 [Koreanbots.rs](https://github.com/AkiaCode/Koreanbots.rs)
 
+[koreanbots-sdk-rs](https://github.com/azestkingscrown/koreanbots-sdk-rs)
+
 ## Go
 
 [gokoreanbots](https://github.com/simsimler/gokoreanbots)
